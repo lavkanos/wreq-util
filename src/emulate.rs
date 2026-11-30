@@ -66,6 +66,7 @@ define_enum!(
     Chrome153 => ("chrome_153", v153::emulation),
     Chrome154 => ("chrome_154", v154::emulation),
     Chrome156 => ("chrome_156", v156::emulation),
+    Chrome157 => ("chrome_157", v157::emulation),
 
     // Edge versions
     Edge101 => ("edge_101", edge101::emulation),

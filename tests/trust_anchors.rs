@@ -14,6 +14,7 @@ async fn reused_native_emulation_retains_trust_anchors_on_new_connections() {
         Profile::Chrome153,
         Profile::Chrome154,
         Profile::Chrome156,
+        Profile::Chrome157,
     ] {
         let native = profile.into_emulation();
         let expected = native

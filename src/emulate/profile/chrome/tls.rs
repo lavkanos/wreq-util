@@ -248,6 +248,7 @@ mod tests {
             crate::Profile::Chrome153,
             crate::Profile::Chrome154,
             crate::Profile::Chrome156,
+            crate::Profile::Chrome157,
         ] {
             let native = profile.into_emulation();
             let cloned = native.clone();
@@ -261,7 +262,9 @@ mod tests {
                 expected.sort_unstable();
                 if matches!(
                     profile,
-                    crate::Profile::Chrome154 | crate::Profile::Chrome156
+                    crate::Profile::Chrome154
+                        | crate::Profile::Chrome156
+                        | crate::Profile::Chrome157
                 ) {
                     assert_eq!(decoded, expected);
                 }
